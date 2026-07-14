@@ -1,0 +1,54 @@
+{
+  "manifest_version": 3,
+  "name": "Workday Helper",
+  "description": "Automatically fill Workday timesheets.",
+  "version": "1.0.0",
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Workday Helper"
+  },
+
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "scripting"
+  ],
+
+  "host_permissions": [
+    "https://*.myworkday.com/*",
+    "https://*.workday.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.myworkday.com/*",
+        "https://*.workday.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "inject.js"
+      ],
+      "matches": [
+        "https://*.myworkday.com/*",
+        "https://*.workday.com/*"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workday Helper</title>
+
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>🚀 Workday Helper</h2>
+
+    <div class="section">
+
+        <label for="startTime">Start Time</label>
+        <input
+            id="startTime"
+            type="time"
+            value="09:00"
+        >
+
+    </div>
+
+    <div class="section">
+
+        <label for="endTime">End Time</label>
+        <input
+            id="endTime"
+            type="time"
+            value="18:00"
+        >
+
+    </div>
+
+    <div class="section">
+
+        <label for="comment">Comment</label>
+
+        <textarea
+            id="comment"
+            rows="3"
+            placeholder="Regular Work"
+        ></textarea>
+
+    </div>
+
+    <hr>
+
+    <div class="section">
+
+        <label>
+
+            <input
+                id="skipFilled"
+                type="checkbox"
+                checked
+            >
+
+            Skip already filled days
+
+        </label>
+
+    </div>
+
+    <div class="section">
+
+        <label>
+
+            <input
+                id="autoOk"
+                type="checkbox"
+                checked
+            >
+
+            Auto click OK
+
+        </label>
+
+    </div>
+
+    <hr>
+
+    <button id="fillWeekBtn" class="primary">
+
+        Fill Whole Week
+
+    </button>
+
+    <button id="saveBtn">
+
+        Save Settings
+
+    </button>
+
+    <hr>
+
+    <div id="status">
+
+        Ready.
+
+    </div>
+
+</div>
+
+<script src="popup.js"></script>
+
+</body>
+</html>
